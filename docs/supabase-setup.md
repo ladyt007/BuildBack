@@ -47,8 +47,8 @@ all-or-nothing step), so it's safe to run again once it's fixed.
 3. Leave **Confirm email** turned **on**. People will get an email with a link to confirm their account before
    they can sign in. This stops fake accounts.
 4. Go to **Authentication → URL Configuration**:
-   - **Site URL:** `https://buildback-community.netlify.app`
-   - **Redirect URLs:** click **Add URL** and add `https://buildback-community.netlify.app/**`
+   - **Site URL:** `https://buildback.tech`
+   - **Redirect URLs:** click **Add URL** and add `https://buildback.tech/**`
      and `buildback://**` (the second one is for the phone apps).
    - Click **Save**.
 
@@ -86,7 +86,7 @@ address.)
 
 Once the live site is connected:
 
-1. Go to `https://buildback-community.netlify.app`, create your account and click the link in the
+1. Go to `https://buildback.tech`, create your account and click the link in the
    confirmation email.
 2. In Supabase, open **SQL Editor → New query**, paste this with **your** email address, and click **Run**:
 

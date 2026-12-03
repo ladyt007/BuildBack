@@ -21,7 +21,7 @@ export const Config = {
   showPaidPlans: Platform.OS !== 'ios',
 
   /** Public website, used for share links. */
-  siteUrl: process.env.EXPO_PUBLIC_SITE_URL ?? 'https://buildback-community.netlify.app',
+  siteUrl: process.env.EXPO_PUBLIC_SITE_URL || 'https://buildback.tech',
 
   /** Payment links (e.g. Stripe Payment Links) for BuildBack's own paid plans. */
   links: {

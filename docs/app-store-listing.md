@@ -12,10 +12,10 @@ Everything to paste into App Store Connect (Apple) and the Play Console (Google)
 | Primary category | Lifestyle |
 | Secondary category | Social Networking |
 | Price | Free |
-| Privacy Policy URL | https://buildback-community.netlify.app/privacy |
-| Terms of Use URL | https://buildback-community.netlify.app/terms |
-| Support URL | https://buildback-community.netlify.app |
-| Marketing URL | https://buildback-community.netlify.app |
+| Privacy Policy URL | https://buildback.tech/privacy |
+| Terms of Use URL | https://buildback.tech/terms |
+| Support URL | https://buildback.tech |
+| Marketing URL | https://buildback.tech |
 | Bundle ID / package | app.buildback.community |
 
 ## Promotional text (Apple, 170)
