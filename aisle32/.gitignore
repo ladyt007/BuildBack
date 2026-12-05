@@ -1,0 +1,7 @@
+.godot/
+*.import
+/android/
+*.translation
+export_presets.cfg
+*.keystore
+build/
