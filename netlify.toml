@@ -1,12 +1,71 @@
 [build]
-  command = "npx expo export --platform web"
+  command = "bash scripts/build-site.sh"
   publish = "dist"
 
 [build.environment]
   NODE_VERSION = "22"
 
-# Every link (e.g. /business/123) loads the app, which then shows the right page.
+# Site layout:
+#   /            hub page listing every app
+#   /buildback/  BuildBack's landing page
+#   /app/        the BuildBack web app
+
+# Links shared before the app moved to /app (claim invites, shared businesses, etc.) still work.
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
+  from = "/business/*"
+  to = "/app/business/:splat"
+  status = 301
+[[redirects]]
+  from = "/neighbor/*"
+  to = "/app/neighbor/:splat"
+  status = 301
+[[redirects]]
+  from = "/wish/*"
+  to = "/app/wish/:splat"
+  status = 301
+[[redirects]]
+  from = "/neighbors"
+  to = "/app/neighbors"
+  status = 301
+[[redirects]]
+  from = "/wishes"
+  to = "/app/wishes"
+  status = 301
+[[redirects]]
+  from = "/impact"
+  to = "/app/impact"
+  status = 301
+[[redirects]]
+  from = "/profile"
+  to = "/app/profile"
+  status = 301
+[[redirects]]
+  from = "/auth"
+  to = "/app/auth"
+  status = 301
+[[redirects]]
+  from = "/welcome"
+  to = "/app/welcome"
+  status = 301
+[[redirects]]
+  from = "/promote"
+  to = "/app/promote"
+  status = 301
+[[redirects]]
+  from = "/admin"
+  to = "/app/admin"
+  status = 301
+[[redirects]]
+  from = "/privacy"
+  to = "/app/privacy"
+  status = 301
+[[redirects]]
+  from = "/terms"
+  to = "/app/terms"
+  status = 301
+
+# Every page inside the app (e.g. /app/business/123) loads the app, which then shows the right screen.
+[[redirects]]
+  from = "/app/*"
+  to = "/app/index.html"
   status = 200

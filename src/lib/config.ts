@@ -20,8 +20,8 @@ export const Config = {
    */
   showPaidPlans: Platform.OS !== 'ios',
 
-  /** Public website, used for share links. */
-  siteUrl: process.env.EXPO_PUBLIC_SITE_URL || 'https://buildback.tech',
+  /** Web version of the app, used for share and claim links. */
+  siteUrl: process.env.EXPO_PUBLIC_SITE_URL || 'https://buildback.tech/app',
 
   /** Payment links (e.g. Stripe Payment Links) for BuildBack's own paid plans. */
   links: {

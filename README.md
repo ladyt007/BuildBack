@@ -86,14 +86,25 @@ Reviewers (`is_admin` in `profiles`) see four queues:
 
 ### Website (Netlify)
 
+buildback.tech is laid out like this:
+
+| Address | What it is | Source |
+| --- | --- | --- |
+| `/` | Home page listing every app | `landing/index.html` |
+| `/buildback/` | BuildBack's landing page | `landing/buildback/` |
+| `/app/` | The BuildBack web app | this Expo project (`experiments.baseUrl` is `/app`) |
+
+To add another app to the home page, copy one `app-card` block in `landing/index.html` and change its text and
+links. Old links like `/business/123` are sent on to `/app/business/123` by `netlify.toml`.
+
 The site is deployed by building it and uploading the finished files (no GitHub connection to Netlify):
 
 ```bash
-npx expo export --platform web     # builds the site into dist/
+bash scripts/build-site.sh     # builds the app into dist/app and copies landing/ into dist/
 ```
 
 Then upload `dist/` to the Netlify site, with the same `EXPO_PUBLIC_…` values from your `.env` set when you
-build. `netlify.toml` holds the settings that send every link (like `/business/123`) to the app.
+build.
 
 ### iPhone and Android (no Mac needed)
 
