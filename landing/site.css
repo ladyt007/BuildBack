@@ -164,3 +164,6 @@ p { margin: 0 0 12px; }
 .app-card-soon { border-style: dashed; }
 @media (prefers-color-scheme: dark) { .hub-hero .eyebrow { color: #8b9bff; } .btn-blue { background: #4a5fff; } }
 @media (max-width: 400px) { .app-actions .btn { width: 100%; } }
+.app-art-photo { display: block; padding: 0; background: #9ad1e6; }
+.app-art-photo img { width: 100%; height: 100%; object-fit: cover; }
+.btn-teal { background: #2a9d8f; color: #fff; }

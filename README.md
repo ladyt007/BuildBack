@@ -92,6 +92,7 @@ buildback.tech is laid out like this:
 | --- | --- | --- |
 | `/` | Home page listing every app | `landing/index.html` |
 | `/buildback/` | BuildBack's landing page | `landing/buildback/` |
+| `/aisle32/` | Aisle 32 game page | `landing/aisle32/` |
 | `/app/` | The BuildBack web app | this Expo project (`experiments.baseUrl` is `/app`) |
 
 To add another app to the home page, copy one `app-card` block in `landing/index.html` and change its text and
